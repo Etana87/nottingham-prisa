@@ -1,0 +1,124 @@
+.carta {
+  padding: 6rem 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.carta-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.carta-etiqueta {
+  font-family: var(--fuente-cuerpo);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-acento);
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.carta-titulo {
+  font-family: var(--fuente-titulo);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+}
+
+.carta-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+
+.carta-tab {
+  padding: 0.6rem 1.4rem;
+  border: 1px solid rgba(0,0,0,0.15);
+  background: none;
+  font-family: var(--fuente-cuerpo);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: var(--color-gris);
+}
+
+.carta-tab:hover {
+  border-color: var(--color-acento);
+  color: var(--color-acento);
+}
+
+.carta-tab.activo {
+  background-color: var(--color-texto);
+  border-color: var(--color-texto);
+  color: var(--color-fondo);
+}
+
+.carta-platos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+  gap: 0;
+}
+
+.carta-plato {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 1.2rem 0;
+  border-bottom: 1px solid rgba(0,0,0,0.07);
+}
+
+.carta-plato-info {
+  flex: 1;
+}
+
+.carta-plato-nombre {
+  font-family: var(--fuente-cuerpo);
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.carta-plato-desc {
+  font-size: 0.82rem;
+  color: var(--color-gris);
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+.carta-plato-precio {
+  font-family: var(--fuente-titulo);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-acento);
+  white-space: nowrap;
+}
+
+.carta-nota {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 0.82rem;
+  color: var(--color-gris);
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .carta-tabs {
+    gap: 0.4rem;
+  }
+
+  .carta-tab {
+    padding: 0.5rem 0.9rem;
+    font-size: 0.72rem;
+  }
+
+  .carta-platos {
+    grid-template-columns: 1fr;
+  }
+}

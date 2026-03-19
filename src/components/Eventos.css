@@ -1,0 +1,118 @@
+.eventos {
+  padding: 6rem 2rem;
+  background-color: var(--color-texto);
+  color: var(--color-fondo);
+}
+
+.eventos-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.eventos-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.eventos-etiqueta {
+  font-family: var(--fuente-cuerpo);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-acento);
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.eventos-titulo {
+  font-family: var(--fuente-titulo);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+}
+
+.eventos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.evento-card {
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 2rem;
+  transition: border-color 0.2s;
+}
+
+.evento-card:hover {
+  border-color: var(--color-acento);
+}
+
+.evento-fecha {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-acento);
+  margin-bottom: 1rem;
+}
+
+.evento-nombre {
+  font-family: var(--fuente-titulo);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  line-height: 1.2;
+}
+
+.evento-desc {
+  font-size: 0.88rem;
+  font-weight: 300;
+  opacity: 0.6;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.evento-tag {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid rgba(255,255,255,0.2);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.5;
+}
+
+.eventos-vacio {
+  text-align: center;
+  opacity: 0.4;
+  font-size: 0.95rem;
+  padding: 3rem;
+  grid-column: 1 / -1;
+}
+
+.eventos-instagram {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.eventos-instagram a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-fondo);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.5;
+  transition: opacity 0.2s;
+}
+
+.eventos-instagram a:hover {
+  opacity: 1;
+}

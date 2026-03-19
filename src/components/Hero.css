@@ -1,0 +1,65 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 6rem 2rem 4rem;
+  position: relative;
+}
+
+.hero-subtitulo {
+  font-family: var(--fuente-cuerpo);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--color-acento);
+  margin-bottom: 1.5rem;
+}
+
+.hero-titulo {
+  font-family: var(--fuente-titulo);
+  font-size: clamp(3.5rem, 10vw, 8rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--color-texto);
+  margin-bottom: 1.5rem;
+}
+
+.hero-descripcion {
+  font-size: 1.1rem;
+  font-weight: 300;
+  color: var(--color-gris);
+  max-width: 400px;
+  line-height: 1.7;
+  margin-bottom: 3rem;
+}
+
+.hero-boton {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background-color: var(--color-texto);
+  color: var(--color-fondo);
+  font-family: var(--fuente-cuerpo);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.hero-boton:hover {
+  background-color: var(--color-acento);
+  color: white;
+}
+
+.hero-separador {
+  margin-top: 5rem;
+  width: 1px;
+  height: 80px;
+  background-color: var(--color-acento);
+}
